@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+    color: blueviolet;
+    font-size: 2.8rem;
+    text-align: center;
+    margin: 1rem 0 3rem 0;
+}
+
+.card-servicios{
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    
+}
+
+.tarjetas{
+    width: 250px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1rem;
+    text-align: center;
+    box-shadow: 0 0 8px 4px #21242779;
+    border-radius: 10px;
+}
+
+.tarjetas h2{
+    width: 200px;
+    color: rgb(81, 81, 196);
+}
+
+.agregar-subscripcion{
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    color: #efefef;
+    background-color: rgb(97, 97, 161);
+    border-radius: 5px;
+}
+
+.btn-suscripciones{
+    margin: 2rem;
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    color: #efefef;
+    background-color: rgb(97, 97, 161);
+    border-radius: 5px;
+}
+
+.suscripciones{
+    width: 500px;
+    margin: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 0 8px 2px #21242779;
+    border-radius: 10px;
+}
+
+.suscripciones h2{
+    color: rgb(81, 81, 196);
+    margin: 1rem 0;
+}
+
+.suscripciones h3{
+    margin: 1rem 0;
+}
+
+.btn-quitar-seleccion{
+    margin-left: 1rem;
+    padding: 5px;
+    font-size: 0.8rem;
+    border: none;
+    color: red;
+    background-color: transparent;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.info-plan{
+    font-size: 1rem;
+}
